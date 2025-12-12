@@ -1,0 +1,13 @@
+PLACEHOLDER FILE
+================
+
+Place a real avatar.png image in this directory for the Profile screen.
+
+You can use any square profile image (recommended size: 100x100 or 200x200 pixels).
+
+Rename this file by removing the .txt extension once you have the real avatar.png.
+
+For testing purposes, you could use:
+- A generated avatar from https://ui-avatars.com/api/?name=User&size=200
+- Any free stock photo from https://unsplash.com/
+- Or create a simple avatar using any image editing tool

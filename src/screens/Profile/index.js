@@ -7,7 +7,7 @@ const Profile = ({ navigation }) => {
     <Box mt={"$5"} mx={"$5"} backgroundColor="$blueGray100" flex={1} marginTop={"$20"} flexDirection="column">
       <ScrollView>
         <VStack backgroundColor="$blueGray100" width={"$full"} mb={"$10"}>
-          <Image source={require("../../assets/images/avatar.png")} size="2xl" borderRadius={"$full"} alignSelf="center" alt="Foto Profil" />
+          <Image source={{ uri: "https://ui-avatars.com/api/?name=User&size=200&background=3B82F6&color=fff" }} size="2xl" borderRadius={"$full"} alignSelf="center" alt="Foto Profil" />
           <Text fontSize={"$xl"} alignSelf="center" marginTop={"$5"} fontWeight="$bold">
             Nama User
           </Text>
